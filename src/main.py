@@ -11,7 +11,7 @@ def main():
     )
 
     response = client.chat.completions.create(
-        model=os.getenv("AI_MODEL_API_MODEL"),
+        model=os.getenv("AI_MODEL_API_MODEL", "openrouter/free"),
         messages=[
             {"role": "user", "content": "Hello, how are you?"}
         ],
