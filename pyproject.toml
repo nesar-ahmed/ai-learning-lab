@@ -1,0 +1,10 @@
+[project]
+name = "ai-learning-lab"
+version = "1.0.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=2.42.0",
+    "python-dotenv>=1.2.2",
+]
